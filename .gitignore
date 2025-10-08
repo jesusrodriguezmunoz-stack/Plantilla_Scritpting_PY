@@ -1,0 +1,15 @@
+# Ignorar archivos .zip
+*.zip
+
+# Ignorar archivos .yaml
+*.yaml
+
+# Ignorar archivos .json
+*.json
+
+__pycache__/
+*.pyc
+
+# Ignorar directorios específicos
+REPO_CLONED/
+REPO_FIXED/
